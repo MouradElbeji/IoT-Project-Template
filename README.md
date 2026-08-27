@@ -34,8 +34,3 @@
 *(Provide a clear image or Fritzing schematic showing how the microcontroller and sensors are connected together)*
 ```text
 [ Insert Image or Link to Circuit Diagram Here ]
-📂 IoT-Project/
-│── 📂 firmware/         # Source code for the microcontroller (Arduino/ESP32 sketches or Python scripts)
-│── 📂 backend/          # Server-side code, database scripts, or cloud integration (if applicable)
-│── 📂 schematics/       # Circuit diagrams, Fritzing files, or wiring photos
-│── 📄 README.md         # Project documentation file
